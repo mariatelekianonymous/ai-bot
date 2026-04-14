@@ -1,0 +1,8 @@
+mss
+Pillow
+requests
+python-dotenv
+openai-whisper
+sounddevice
+numpy
+scipy
